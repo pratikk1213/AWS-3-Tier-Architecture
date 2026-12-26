@@ -2,11 +2,11 @@
 
 ## 1. Overview
 
-Created six subnets inside the custom Amazon VPC named `Sentinel-VPC`.
+Created six subnets inside the custom AWS Virtual Private Cloud (VPC) named Sentinel-VPC.
 
 The subnets divide the VPC network into smaller IP address ranges to organize the Web, Application, and Database tiers.
 
-The subnets are distributed across two Availability Zones in the AWS Mumbai Region (`ap-south-1`).
+The subnets are distributed across two Availability Zones in the AWS Mumbai Region (ap-south-1).
 
 ## 2. VPC Details
 
@@ -20,7 +20,7 @@ The subnets are distributed across two Availability Zones in the AWS Mumbai Regi
 
 ## 3. Subnet Allocation
 
-| Subnet Name | IPv4 CIDR | Network Tier |
+| Subnet Name | IPv4 CIDR | Intended Tier |
 |---|---|---|
 | Public-Web-AZ1 | 10.0.1.0/24 | Web |
 | Public-Web-AZ2 | 10.0.2.0/24 | Web |
@@ -29,52 +29,81 @@ The subnets are distributed across two Availability Zones in the AWS Mumbai Regi
 | Private-DB-AZ1 | 10.0.21.0/24 | Database |
 | Private-DB-AZ2 | 10.0.22.0/24 | Database |
 
-**Note:** The subnet names represent their intended roles. Public and private routing will be configured separately using route tables and an Internet Gateway.
+**Note:** Public and private are intended subnet roles at this stage. Actual public or private routing will be configured using route tables and an Internet Gateway.
 
-## 4. Why Multiple Subnets?
+## 4. Why Subnet Segmentation?
 
-- Network segmentation: Separates different infrastructure layers.
-- Security: Helps control communication between network tiers.
-- Availability: Distributes resources across two Availability Zones.
-- Network management: Makes IP address allocation and routing easier to manage.
+- Separates Web, Application, and Database resources.
+- Organizes IP address allocation.
+- Helps implement network security.
+- Supports availability across multiple Availability Zones.
+- Makes network management easier.
 
-## 5. Subnet Configuration Process
+## 5. Implementation Steps
 
-1. Opened Amazon VPC in the AWS Management Console.
+1. Opened Amazon VPC in AWS Management Console.
 2. Navigated to the Subnets section.
-3. Selected the custom VPC `Sentinel-VPC`.
-4. Configured six subnet CIDR blocks.
+3. Selected the custom VPC Sentinel-VPC.
+4. Configured six IPv4 CIDR blocks.
 5. Distributed the subnets across two Availability Zones.
 6. Created and verified all six subnets.
 
 ## 6. Verification
 
-- All six subnets were created successfully.
-- Each subnet belongs to Sentinel-VPC.
-- Each subnet has a unique IPv4 CIDR block.
-- Subnets are distributed across two Availability Zones.
-- AWS subnet state shows Available.
+- Six subnets created successfully.
+- All subnets associated with Sentinel-VPC.
+- Unique IPv4 CIDR blocks assigned.
+- Two Availability Zones selected.
+- All subnet states verified as Available.
 
 ## 7. Screenshot Evidence
 
-### Subnet Overview
+### 7.1 Complete Subnet Overview
 
-![Six Subnets Created](../Screenshots/02-Subnets/01-six-subnets-created.png)
+![Six Subnets Overview](../Screenshots/02-Subnets/01-six-subnets-overview.png)
 
-### Individual Subnet Details
+### 7.2 Public Web Subnets
 
-![Subnet Details](../Screenshots/02-Subnets/02-subnet-details.png)
+**Public-Web-AZ1**
+
+![Public Web AZ1](../Screenshots/02-Subnets/02-public-web-az1.png)
+
+**Public-Web-AZ2**
+
+![Public Web AZ2](../Screenshots/02-Subnets/03-public-web-az2.png)
+
+### 7.3 Private Application Subnets
+
+**Private-App-AZ1**
+
+![Private App AZ1](../Screenshots/02-Subnets/04-private-app-az1.png)
+
+**Private-App-AZ2**
+
+![Private App AZ2](../Screenshots/02-Subnets/05-private-app-az2.png)
+
+### 7.4 Private Database Subnets
+
+**Private-DB-AZ1**
+
+![Private DB AZ1](../Screenshots/02-Subnets/06-private-db-az1.png)
+
+**Private-DB-AZ2**
+
+![Private DB AZ2](../Screenshots/02-Subnets/07-private-db-az2.png)
+
+
 
 ## 8. Key Learnings
 
-- Understanding AWS subnet architecture.
-- IPv4 CIDR allocation and subnetting.
+- AWS subnet creation and configuration.
+- IPv4 CIDR allocation.
+- Subnet segmentation.
 - Availability Zone distribution.
-- Network segmentation.
 - Difference between subnet creation and public/private routing.
 
 ## 9. Implementation Status
 
-**Status:** Subnet Creation Completed
+**Completed:** VPC subnet creation and verification.
 
-**Next Step:** Internet Gateway and Route Table Configuration.
+**Pending:** Internet Gateway, route tables, and public/private routing configuration.
