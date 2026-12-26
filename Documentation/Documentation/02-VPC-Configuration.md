@@ -22,6 +22,11 @@ The VPC provides an isolated network environment for deploying and managing clou
 - [ ] CIDR block verified.
 - [ ] Screenshot captured.
 
-## Screenshot.
-<img width="1327" height="593" alt="image" src="https://github.com/user-attachments/assets/deb1e6dc-4e89-4e6a-8bc2-4a6a03f58f38" />
+## Screenshot Evidence
+
+### VPC Creation
+
+The following screenshot shows the successfully created Sentinel-VPC in the AWS Mumbai region.
+
+![Sentinel VPC Created](../../Screenshots/01-VPC/01-vpc-created.png.png)
 
