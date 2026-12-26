@@ -24,3 +24,5 @@ The VPC provides an isolated network environment for deploying and managing clou
 
 ## Screenshot
 Add the VPC creation screenshot here after uploading it to GitHub.
+<img width="1327" height="593" alt="image" src="https://github.com/user-attachments/assets/deb1e6dc-4e89-4e6a-8bc2-4a6a03f58f38" />
+
