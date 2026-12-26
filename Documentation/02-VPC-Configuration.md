@@ -28,5 +28,5 @@ The VPC provides an isolated network environment for deploying and managing clou
 
 The following screenshot shows the successfully created Sentinel-VPC in the AWS Mumbai region.
 
-![Sentinel VPC Created](../../Screenshots/01-VPC/01-vpc-created.png.png)
+![Sentinel VPC](../Screenshots/01-VPC/01-vpc-created.png.png)
 
