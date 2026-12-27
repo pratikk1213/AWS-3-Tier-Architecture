@@ -33,21 +33,19 @@ Default outbound rule allowing all traffic to 0.0.0.0/0.
 
 Verify the security group, associated VPC, inbound rules and outbound rules in the AWS EC2 console.
 
-## Screenshot Evidence
+## 5. Screenshot Evidence
 
-All configuration screenshots are stored in the following GitHub directory:
+### 5.1 Security Group Overview
 
-**[View Security Group Screenshots](../Screenshots/06-Security-Groups/)**
+![Security Group Details](../Screenshots/06-Security-Groups/01-security-group-details.png)
 
-### Evidence Files
+### 5.2 Inbound Security Rules
 
-1. `01-Security-Group-Details.png`
-2. `02-Inbound-Rules.png`
-3. `03-Outbound-Rules.png`
+![Inbound Rules Configuration](../Screenshots/06-Security-Groups/02-inbound-rules.png)
 
-### Screenshot Directory
+### 5.3 Outbound Security Rules
 
-`Screenshots/06-Security-Groups/`
+![Outbound Rules Configuration](../Screenshots/06-Security-Groups/03-outbound-rules.png)
 
 
 ## Status
