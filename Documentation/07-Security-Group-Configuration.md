@@ -37,17 +37,15 @@ Verify the security group, associated VPC, inbound rules and outbound rules in t
 
 ### 5.1 Security Group Overview
 
-![Security Group Details](../Screenshots/06-Security-Groups/01-security-group-details.png)
+![Security Group Details](../Screenshots/06-Security-Groups/01-Security-Group-Details.png)
 
 ### 5.2 Inbound Security Rules
 
-![Inbound Rules Configuration](../Screenshots/06-Security-Groups/02-inbound-rules.png)
+![Inbound Rules Configuration](../Screenshots/06-Security-Groups/02-Inbound-Rules.png)
 
 ### 5.3 Outbound Security Rules
 
-![Outbound Rules Configuration](../Screenshots/06-Security-Groups/03-outbound-rules.png)
-
-
+![Outbound Rules Configuration](../Screenshots/06-Security-Groups/03-Outbound-Rules.png)
 ## Status
 
 Completed after successful creation and verification.
