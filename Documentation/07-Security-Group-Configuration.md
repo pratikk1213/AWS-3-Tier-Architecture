@@ -35,7 +35,20 @@ Verify the security group, associated VPC, inbound rules and outbound rules in t
 
 ## Screenshot Evidence
 
-Refer to `Screenshots/06-Security-Groups/`.
+All configuration screenshots are stored in the following GitHub directory:
+
+**[View Security Group Screenshots](../Screenshots/06-Security-Groups/)**
+
+### Evidence Files
+
+1. `01-Security-Group-Details.png`
+2. `02-Inbound-Rules.png`
+3. `03-Outbound-Rules.png`
+
+### Screenshot Directory
+
+`Screenshots/06-Security-Groups/`
+
 
 ## Status
 
