@@ -17,10 +17,10 @@ Created a custom Amazon Virtual Private Cloud (VPC) to establish an isolated net
 The VPC provides an isolated network environment for deploying and managing cloud resources.
 
 ## Verification
-- [ h] VPC created successfully.
-- [ ] VPC state shows Available.
-- [ ] CIDR block verified.
-- [ ] Screenshot captured.
+- VPC created successfully.
+- VPC state shows Available.
+- CIDR block verified.
+- Screenshot captured.
 
 ## Screenshot Evidence
 
